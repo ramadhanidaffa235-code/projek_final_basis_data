@@ -1,0 +1,17 @@
+{
+  "name": "projek_final_basis_data",
+  "version": "1.0.0",
+  "description": "REST API Smart Village berbasis Express dan MySQL2",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["express", "mysql2", "smart-village"],
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.3.0",
+    "mysql2": "^3.26.6"
+  }
+}
